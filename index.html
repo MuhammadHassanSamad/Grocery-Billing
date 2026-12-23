@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Grocery Billing System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+        <h1>Grocery Store</h1>
+        <p>Simple Grocery Billing System</p>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container">
+
+        <!-- Grocery Items Section -->
+        <section class="grocery-section">
+
+            <h2>Select Grocery Items</h2>
+
+            <div class="items">
+
+                <button class="item-btn" id="rice">Rice</button>
+
+                <button class="item-btn" id="potato">Potato</button>
+
+                <button class="item-btn" id="oil">Oil</button>
+
+                <button class="item-btn" id="chicken">Chicken</button>
+
+                <button class="item-btn" id="flour">Flour</button>
+
+            </div>
+
+            <!-- Selection Area -->
+            <div id="selection-area">
+
+                <h3>Select Item Type</h3>
+
+                <p>Click any grocery item to get started.</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Price Card Section -->
+        <section class="price-section">
+
+            <h2>Price Card</h2>
+
+            <div id="bill-items">
+
+                <p>No items selected yet.</p>
+
+            </div>
+
+            <hr>
+
+            <h3>Total: Rs. <span id="total">0</span></h3>
+
+            <button id="calculate-btn">
+                Calculate Total
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
